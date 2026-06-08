@@ -1,0 +1,6 @@
+{
+  "name": "RB Motion & Films",
+  "description": "Premium 3D Cinematic Portfolio for Rohan Bhardwaj, AI Video Editor & Creative Director.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
